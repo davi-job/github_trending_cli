@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "github_trending_cli": {
+      "commandName": "Project",
+      "commandLineArgs": "--duration year\r\n--limit 5"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}
